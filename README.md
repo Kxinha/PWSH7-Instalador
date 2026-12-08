@@ -1,14 +1,16 @@
-## Instalador PowerShell 7 🟦
+## PowerShell 7 Installer 🟦
 
-Esse programa instala versão 7 do PowerShell no Windows usando apenas um comando.
+> **Archived:** this was one of my first scripts and is no longer maintained. On current Windows, `winget install --id Microsoft.PowerShell` does the same job.
 
-## Como utilizar❓
-**Copie e cole o código no powershell, e pressione Enter:**  
-   - **Windows 10 e 11**: 🚀
+Installs PowerShell 7 on Windows with a single command.
+
+## How to use ❓
+**Paste the command into PowerShell and press Enter:**
+   - **Windows 10 and 11**: 🚀
      ```
-     irm https://github.com/gabrielmf1998/PWSH-7-Instalador/releases/download/pwsh7executor/PWSH7-Executor.ps1 | iex
+     irm https://github.com/Kxinha/PWSH7-Instalador/releases/download/pwsh7executor/PWSH7-Executor.ps1 | iex
      ```
-   - **Caso seja Windows Server 2016, precisa alterar TLS para 1.2**: 🚀
+   - **On Windows Server 2016, switch to TLS 1.2 first**: 🚀
      ```
      [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
      ```
